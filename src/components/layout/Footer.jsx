@@ -66,7 +66,6 @@ export default function Footer() {
             <div className="space-y-3 text-sm text-primary-foreground/70">
               <p className="font-semibold text-primary-foreground">REJG Legacy Properties</p>
               <p>Austin, Texas</p>
-              <a href="tel:7379990256" className="block hover:text-accent transition-colors font-semibold">📞 737-999-0256</a>
               <a href="mailto:contact@rejglegacyproperties.com" className="block hover:text-accent transition-colors text-xs break-all">contact@rejglegacyproperties.com</a>
               <Link to="/contact" className="block hover:text-accent transition-colors mt-2">
                 Send us a message →
