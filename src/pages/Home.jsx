@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Home as HomeIcon, Users, Handshake, Shield, Heart, Building2, Phone, Mail, MapPin, CheckCircle } from "lucide-react";
+import { ArrowRight, Home as HomeIcon, Users, Handshake, Shield, Heart, Building2, Mail, MapPin, CheckCircle } from "lucide-react";
 
 const heroImage = "https://media.base44.com/images/public/69da98c225a706a681e19690/8193a4729_generated_4fbef46c.png";
 const interiorImage = "https://media.base44.com/images/public/69da98c225a706a681e19690/5db47d755_generated_6aa2a130.png";
@@ -42,9 +42,7 @@ function FloatCard({ icon: Icon, title, desc, link, cta, color }) {
           ...glass(),
           padding: 28,
           transform: h ? "translateY(-6px)" : "translateY(0)",
-          boxShadow: h
-            ? `0 20px 48px rgba(15,30,53,0.18), 0 0 0 2px ${color}`
-            : "0 8px 32px rgba(15,30,53,0.1)",
+          boxShadow: h ? `0 20px 48px rgba(15,30,53,0.18), 0 0 0 2px ${color}` : "0 8px 32px rgba(15,30,53,0.1)",
           borderColor: h ? color : C.border,
           cursor: "pointer",
         }}
@@ -96,8 +94,6 @@ function PartnerCard({ org, type }) {
 }
 
 export default function Home() {
-  const [heroHover, setHeroHover] = useState(false);
-
   return (
     <div style={{ background: C.warm, fontFamily: "system-ui, sans-serif" }}>
       <style>{`
@@ -105,32 +101,23 @@ export default function Home() {
         @keyframes shimmer { 0%{opacity:0.6} 50%{opacity:1} 100%{opacity:0.6} }
       `}</style>
 
-      {/* ── HERO ── */}
+      {/* HERO */}
       <section style={{ position: "relative", background: C.navy, color: "#fff", overflow: "hidden", minHeight: "90vh", display: "flex", alignItems: "center" }}>
         <div style={{ position: "absolute", inset: 0 }}>
           <img src={heroImage} alt="REJG Legacy Properties" style={{ width: "100%", height: "100%", objectFit: "cover", opacity: 0.18 }} />
           <div style={{ position: "absolute", inset: 0, background: `linear-gradient(135deg, ${C.navy} 40%, rgba(15,30,53,0.85) 70%, rgba(26,122,74,0.15) 100%)` }} />
         </div>
-
-        {/* Floating orbs */}
         <div style={{ position: "absolute", top: "10%", right: "8%", width: 300, height: 300, borderRadius: "50%", background: `radial-gradient(circle, rgba(201,168,76,0.07) 0%, transparent 70%)`, animation: "float 6s ease-in-out infinite" }} />
         <div style={{ position: "absolute", bottom: "15%", right: "20%", width: 200, height: 200, borderRadius: "50%", background: `radial-gradient(circle, rgba(26,122,74,0.08) 0%, transparent 70%)`, animation: "float 8s ease-in-out infinite reverse" }} />
-
         <div style={{ position: "relative", maxWidth: 1200, margin: "0 auto", padding: "80px 24px", width: "100%" }}>
           <div style={{ maxWidth: 680 }}>
-            {/* Eyebrow */}
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8, background: "rgba(201,168,76,0.12)", border: `1px solid rgba(201,168,76,0.3)`, borderRadius: 24, padding: "6px 16px", marginBottom: 24 }}>
               <div style={{ width: 6, height: 6, borderRadius: "50%", background: C.gold, animation: "shimmer 2s infinite" }} />
-              <span style={{ fontSize: 11, fontWeight: 700, color: C.goldLight, textTransform: "uppercase", letterSpacing: "0.12em" }}>
-                REJG Legacy Properties — A RE Jones Global LLC Company
-              </span>
+              <span style={{ fontSize: 11, fontWeight: 700, color: C.goldLight, textTransform: "uppercase", letterSpacing: "0.12em" }}>REJG Legacy Properties — A RE Jones Global LLC Company</span>
             </div>
-
             <h1 style={{ fontSize: "clamp(40px, 6vw, 72px)", fontWeight: 900, lineHeight: 1.05, margin: "0 0 20px 0" }}>
-              Dignity Begins<br />
-              <span style={{ color: C.gold }}>with a Door.</span>
+              Dignity Begins<br /><span style={{ color: C.gold }}>with a Door.</span>
             </h1>
-
             <p style={{ fontSize: 18, lineHeight: 1.75, color: "rgba(255,255,255,0.75)", margin: "0 0 12px 0", maxWidth: 560 }}>
               REJG Legacy Properties provides <strong style={{ color: "#fff" }}>100% drug and alcohol free</strong> structured housing
               for justice-impacted individuals, homeless veterans, and turned-out foster youth across Austin, Texas.
@@ -138,7 +125,6 @@ export default function Home() {
             <p style={{ fontSize: 14, lineHeight: 1.7, color: "rgba(255,255,255,0.5)", margin: "0 0 36px 0", maxWidth: 520 }}>
               Stable housing is the first step toward lasting change. Structure, accountability, and dignity — for people ready to rebuild.
             </p>
-
             <div style={{ display: "flex", gap: 14, flexWrap: "wrap", marginBottom: 48 }}>
               <Link to="/apply" style={{ textDecoration: "none" }}>
                 <button style={{ padding: "14px 28px", background: `linear-gradient(135deg, ${C.gold}, ${C.goldLight})`, color: C.navy, border: "none", borderRadius: 10, cursor: "pointer", fontWeight: 800, fontSize: 14, letterSpacing: "0.04em", boxShadow: `0 4px 20px rgba(201,168,76,0.35)` }}>
@@ -146,18 +132,14 @@ export default function Home() {
                 </button>
               </Link>
               <Link to="/partners" style={{ textDecoration: "none" }}>
-                <button style={{ padding: "14px 28px", background: "transparent", color: "#fff", border: "1px solid rgba(255,255,255,0.3)", borderRadius: 10, cursor: "pointer", fontWeight: 700, fontSize: 14 }}>
-                  Partner With Us
-                </button>
+                <button style={{ padding: "14px 28px", background: "transparent", color: "#fff", border: "1px solid rgba(255,255,255,0.3)", borderRadius: 10, cursor: "pointer", fontWeight: 700, fontSize: 14 }}>Partner With Us</button>
               </Link>
             </div>
-
-            {/* Quick stats inline */}
             <div style={{ display: "flex", gap: 32, flexWrap: "wrap" }}>
               {[
                 { val: "100%", label: "Drug & Alcohol Free" },
                 { val: "Austin", label: "Central Texas" },
-                { val: "737-999-0256", label: "Call Direct" },
+                { val: "Email Only", label: "contact@rejglegacyproperties.com" },
               ].map(s => (
                 <div key={s.val}>
                   <div style={{ fontSize: 22, fontWeight: 900, color: C.gold }}>{s.val}</div>
@@ -169,7 +151,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── GATEWAY CARDS ── */}
+      {/* GATEWAY CARDS */}
       <section style={{ maxWidth: 1200, margin: "0 auto", padding: "0 24px" }}>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 20, marginTop: -40, position: "relative", zIndex: 10 }}>
           <FloatCard icon={HomeIcon} title="Submit a Housing Inquiry" desc="Individuals seeking housing can submit an inquiry to begin our structured review process." link="/apply" cta="Get Started" color={C.green} />
@@ -178,18 +160,14 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── WHAT WE DO ── */}
+      {/* WHAT WE DO */}
       <section style={{ maxWidth: 1200, margin: "0 auto", padding: "96px 24px" }}>
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 64, alignItems: "center" }}>
           <div>
             <div style={{ fontSize: 11, fontWeight: 700, color: C.green, textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: 12 }}>What We Do</div>
-            <h2 style={{ fontSize: "clamp(28px, 4vw, 44px)", fontWeight: 900, color: C.text, margin: "0 0 20px 0", lineHeight: 1.15 }}>
-              Structured Sober Housing for People Rebuilding Their Lives
-            </h2>
+            <h2 style={{ fontSize: "clamp(28px, 4vw, 44px)", fontWeight: 900, color: C.text, margin: "0 0 20px 0", lineHeight: 1.15 }}>Structured Sober Housing for People Rebuilding Their Lives</h2>
             <p style={{ fontSize: 15, color: C.muted, lineHeight: 1.8, margin: "0 0 36px 0" }}>
-              REJG Legacy Properties provides 100% drug and alcohol free structured living environments
-              for individuals transitioning from instability to self-sufficiency. Our housing is more than
-              a roof — it is the foundation upon which lives are rebuilt.
+              REJG Legacy Properties provides 100% drug and alcohol free structured living environments for individuals transitioning from instability to self-sufficiency.
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
               {[
@@ -217,15 +195,13 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── WHO WE SERVE ── */}
+      {/* WHO WE SERVE */}
       <section style={{ background: C.warmMid, padding: "80px 24px" }}>
         <div style={{ maxWidth: 1200, margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <div style={{ fontSize: 11, fontWeight: 700, color: C.green, textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: 12 }}>Who We Serve</div>
             <h2 style={{ fontSize: "clamp(28px, 4vw, 44px)", fontWeight: 900, color: C.text, margin: "0 0 16px 0" }}>Housing for Those Working Toward Stability</h2>
-            <p style={{ fontSize: 15, color: C.muted, maxWidth: 580, margin: "0 auto", lineHeight: 1.8 }}>
-              We serve individuals referred through courts, treatment programs, nonprofits, and agencies across Central Texas.
-            </p>
+            <p style={{ fontSize: 15, color: C.muted, maxWidth: 580, margin: "0 auto", lineHeight: 1.8 }}>We serve individuals referred through courts, treatment programs, nonprofits, and agencies across Central Texas.</p>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 16 }}>
             {[
@@ -246,22 +222,18 @@ export default function Home() {
           </div>
           <div style={{ textAlign: "center", marginTop: 32 }}>
             <Link to="/who-we-serve" style={{ textDecoration: "none" }}>
-              <button style={{ padding: "12px 28px", background: "transparent", color: C.green, border: `2px solid ${C.green}`, borderRadius: 10, cursor: "pointer", fontWeight: 700, fontSize: 14 }}>
-                Learn More About Who We Serve →
-              </button>
+              <button style={{ padding: "12px 28px", background: "transparent", color: C.green, border: `2px solid ${C.green}`, borderRadius: 10, cursor: "pointer", fontWeight: 700, fontSize: 14 }}>Learn More About Who We Serve →</button>
             </Link>
           </div>
         </div>
       </section>
 
-      {/* ── PARTNER ORGS ── */}
+      {/* PARTNER ORGS */}
       <section style={{ maxWidth: 1200, margin: "0 auto", padding: "80px 24px" }}>
         <div style={{ textAlign: "center", marginBottom: 48 }}>
           <div style={{ fontSize: 11, fontWeight: 700, color: C.gold, textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: 12 }}>Referral Partners</div>
           <h2 style={{ fontSize: "clamp(28px, 4vw, 44px)", fontWeight: 900, color: C.text, margin: "0 0 16px 0" }}>Who Refers to REJG Legacy Properties</h2>
-          <p style={{ fontSize: 15, color: C.muted, maxWidth: 560, margin: "0 auto", lineHeight: 1.8 }}>
-            We work with courts, treatment programs, probation offices, and nonprofit agencies to place individuals quickly and professionally.
-          </p>
+          <p style={{ fontSize: 15, color: C.muted, maxWidth: 560, margin: "0 auto", lineHeight: 1.8 }}>We work with courts, treatment programs, probation offices, and nonprofit agencies to place individuals quickly and professionally.</p>
         </div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 14, marginBottom: 36 }}>
           <PartnerCard org="Travis County Pretrial Services" type="Court / Pretrial" />
@@ -276,14 +248,12 @@ export default function Home() {
         </div>
         <div style={{ textAlign: "center" }}>
           <Link to="/partners" style={{ textDecoration: "none" }}>
-            <button style={{ padding: "14px 32px", background: `linear-gradient(135deg, ${C.green}, ${C.greenLight})`, color: "#fff", border: "none", borderRadius: 10, cursor: "pointer", fontWeight: 800, fontSize: 14, boxShadow: `0 4px 20px rgba(26,122,74,0.3)` }}>
-              Become a Referral Partner →
-            </button>
+            <button style={{ padding: "14px 32px", background: `linear-gradient(135deg, ${C.green}, ${C.greenLight})`, color: "#fff", border: "none", borderRadius: 10, cursor: "pointer", fontWeight: 800, fontSize: 14, boxShadow: `0 4px 20px rgba(26,122,74,0.3)` }}>Become a Referral Partner →</button>
           </Link>
         </div>
       </section>
 
-      {/* ── HOW IT WORKS ── */}
+      {/* HOW IT WORKS */}
       <section style={{ background: C.warmMid, padding: "80px 24px" }}>
         <div style={{ maxWidth: 1200, margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: 48 }}>
@@ -308,50 +278,40 @@ export default function Home() {
           </div>
           <div style={{ textAlign: "center", marginTop: 32 }}>
             <Link to="/referral-process" style={{ textDecoration: "none" }}>
-              <button style={{ padding: "12px 28px", background: "transparent", color: C.green, border: `2px solid ${C.green}`, borderRadius: 10, cursor: "pointer", fontWeight: 700, fontSize: 14 }}>
-                Full Referral Process →
-              </button>
+              <button style={{ padding: "12px 28px", background: "transparent", color: C.green, border: `2px solid ${C.green}`, borderRadius: 10, cursor: "pointer", fontWeight: 700, fontSize: 14 }}>Full Referral Process →</button>
             </Link>
           </div>
         </div>
       </section>
 
-      {/* ── IMPACT STATS ── */}
+      {/* IMPACT STATS */}
       <section style={{ background: C.navy, padding: "80px 24px" }}>
         <div style={{ maxWidth: 1200, margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: 48 }}>
             <div style={{ fontSize: 11, fontWeight: 700, color: C.gold, textTransform: "uppercase", letterSpacing: "0.12em", marginBottom: 12 }}>Why It Matters</div>
             <h2 style={{ fontSize: "clamp(28px, 4vw, 44px)", fontWeight: 900, color: "#fff", margin: "0 0 16px 0" }}>Housing Stability Changes Everything</h2>
-            <p style={{ fontSize: 15, color: "rgba(255,255,255,0.6)", maxWidth: 560, margin: "0 auto", lineHeight: 1.8 }}>
-              When people have a safe, stable, sober place to live, every other part of their life improves.
-            </p>
+            <p style={{ fontSize: 15, color: "rgba(255,255,255,0.6)", maxWidth: 560, margin: "0 auto", lineHeight: 1.8 }}>When people have a safe, stable, sober place to live, every other part of their life improves.</p>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 20, marginBottom: 48 }}>
             <StatCard stat="85%" label="of residents maintain housing stability through program completion" color={C.gold} />
             <StatCard stat="3x" label="more likely to secure employment with stable housing" color={C.greenLight} />
             <StatCard stat="70%" label="reduction in recidivism associated with supportive housing" color={C.gold} />
           </div>
-          <div style={{ textAlign: "center", display: "flex", justifyContent: "center", gap: 14, flexWrap: "wrap" }}>
-            <a href="tel:7379990256" style={{ textDecoration: "none" }}>
-              <button style={{ padding: "14px 28px", background: `linear-gradient(135deg, ${C.gold}, ${C.goldLight})`, color: C.navy, border: "none", borderRadius: 10, cursor: "pointer", fontWeight: 800, fontSize: 14, display: "flex", alignItems: "center", gap: 8 }}>
-                <Phone style={{ width: 16, height: 16 }} /> 737-999-0256
-              </button>
-            </a>
+          <div style={{ textAlign: "center" }}>
             <a href="mailto:contact@rejglegacyproperties.com" style={{ textDecoration: "none" }}>
-              <button style={{ padding: "14px 28px", background: "transparent", color: "#fff", border: "1px solid rgba(255,255,255,0.3)", borderRadius: 10, cursor: "pointer", fontWeight: 700, fontSize: 14, display: "flex", alignItems: "center", gap: 8 }}>
-                <Mail style={{ width: 16, height: 16 }} /> Email Us
+              <button style={{ padding: "14px 28px", background: `linear-gradient(135deg, ${C.gold}, ${C.goldLight})`, color: C.navy, border: "none", borderRadius: 10, cursor: "pointer", fontWeight: 800, fontSize: 14, display: "flex", alignItems: "center", gap: 8, margin: "0 auto" }}>
+                <Mail style={{ width: 16, height: 16 }} /> contact@rejglegacyproperties.com
               </button>
             </a>
           </div>
         </div>
       </section>
 
-      {/* ── CONTACT BAR ── */}
+      {/* CONTACT BAR */}
       <section style={{ background: C.warmMid, padding: "40px 24px" }}>
         <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", justifyContent: "center", gap: 40, flexWrap: "wrap" }}>
           {[
-            { icon: Phone, val: "737-999-0256", label: "Call or Text", href: "tel:7379990256" },
-            { icon: Mail, val: "contact@rejglegacyproperties.com", label: "Email", href: "mailto:contact@rejglegacyproperties.com" },
+            { icon: Mail, val: "contact@rejglegacyproperties.com", label: "Email Us", href: "mailto:contact@rejglegacyproperties.com" },
             { icon: MapPin, val: "Austin, Texas", label: "Central Texas Service Area", href: "/contact" },
           ].map(c => (
             <a key={c.val} href={c.href} style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: 12 }}>
