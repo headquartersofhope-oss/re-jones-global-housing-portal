@@ -73,8 +73,8 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} REJG Legacy Properties | A RE Jones Global LLC Company | All rights reserved.
           </p>
           <div className="flex items-center gap-4 text-xs text-primary-foreground/50">
-            <span>100% Drug &amp; Alcohol Free &middot; Structured Housing</span>
-            <Link to="/sms-terms" className="hover:text-primary-foreground/80 transition-colors underline">SMS Terms &amp; Privacy</Link>
+            <Link to="/privacy" className="hover:text-primary-foreground/80 transition-colors underline">Privacy Policy</Link>
+            <Link to="/sms-terms" className="hover:text-primary-foreground/80 transition-colors underline">SMS Terms</Link>
           </div>
         </div>
       </div>

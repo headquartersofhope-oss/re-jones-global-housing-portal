@@ -17,6 +17,7 @@ import Impact from './pages/Impact';
 import FAQ from './pages/FAQ';
 import Contact from './pages/Contact';
 import SMSTerms from './pages/SMSTerms';
+import Privacy from './pages/Privacy';
 
 const AuthenticatedApp = () => {
   const { isLoadingAuth, isLoadingPublicSettings, authError, navigateToLogin } = useAuth();
@@ -52,6 +53,7 @@ const AuthenticatedApp = () => {
         <Route path="/faq" element={<FAQ />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/sms-terms" element={<SMSTerms />} />
+        <Route path="/privacy" element={<Privacy />} />
         <Route path="*" element={<PageNotFound />} />
       </Route>
     </Routes>
