@@ -67,7 +67,7 @@ export default function Footer() {
               <p className="font-semibold text-primary-foreground">REJG Legacy Properties</p>
               <p>Austin, Texas</p>
               <a href="tel:7379990256" className="block hover:text-accent transition-colors font-semibold">📞 737-999-0256</a>
-              <a href="mailto:rejglegacyproperties@gmail.com" className="block hover:text-accent transition-colors text-xs break-all">rejglegacyproperties@gmail.com</a>
+              <a href="mailto:contact@rejglegacyproperties.com" className="block hover:text-accent transition-colors text-xs break-all">contact@rejglegacyproperties.com</a>
               <Link to="/contact" className="block hover:text-accent transition-colors mt-2">
                 Send us a message →
               </Link>
@@ -80,7 +80,7 @@ export default function Footer() {
             © {new Date().getFullYear()} REJG Legacy Properties | A RE Jones Global LLC Company | All rights reserved.
           </p>
           <p className="text-xs text-primary-foreground/50">
-            100% Drug & Alcohol Free · Structured Housing · Restored Dignity · Stronger Communities
+            100% Drug &amp; Alcohol Free · Structured Housing · Restored Dignity · Stronger Communities
           </p>
         </div>
       </div>

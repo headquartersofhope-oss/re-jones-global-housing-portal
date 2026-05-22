@@ -337,7 +337,7 @@ export default function Home() {
                 <Phone style={{ width: 16, height: 16 }} /> 737-999-0256
               </button>
             </a>
-            <a href="mailto:rejglegacyproperties@gmail.com" style={{ textDecoration: "none" }}>
+            <a href="mailto:contact@rejglegacyproperties.com" style={{ textDecoration: "none" }}>
               <button style={{ padding: "14px 28px", background: "transparent", color: "#fff", border: "1px solid rgba(255,255,255,0.3)", borderRadius: 10, cursor: "pointer", fontWeight: 700, fontSize: 14, display: "flex", alignItems: "center", gap: 8 }}>
                 <Mail style={{ width: 16, height: 16 }} /> Email Us
               </button>
@@ -351,7 +351,7 @@ export default function Home() {
         <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", justifyContent: "center", gap: 40, flexWrap: "wrap" }}>
           {[
             { icon: Phone, val: "737-999-0256", label: "Call or Text", href: "tel:7379990256" },
-            { icon: Mail, val: "rejglegacyproperties@gmail.com", label: "Email", href: "mailto:rejglegacyproperties@gmail.com" },
+            { icon: Mail, val: "contact@rejglegacyproperties.com", label: "Email", href: "mailto:contact@rejglegacyproperties.com" },
             { icon: MapPin, val: "Austin, Texas", label: "Central Texas Service Area", href: "/contact" },
           ].map(c => (
             <a key={c.val} href={c.href} style={{ textDecoration: "none", display: "flex", alignItems: "center", gap: 12 }}>
