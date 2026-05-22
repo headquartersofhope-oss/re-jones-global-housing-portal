@@ -40,9 +40,7 @@ export default function Footer() {
             <ul className="space-y-3">
               {quickLinks.map((link) => (
                 <li key={link.path}>
-                  <Link to={link.path} className="text-sm text-primary-foreground/70 hover:text-accent transition-colors">
-                    {link.label}
-                  </Link>
+                  <Link to={link.path} className="text-sm text-primary-foreground/70 hover:text-accent transition-colors">{link.label}</Link>
                 </li>
               ))}
             </ul>
@@ -53,9 +51,7 @@ export default function Footer() {
             <ul className="space-y-3">
               {supportLinks.map((link) => (
                 <li key={link.path}>
-                  <Link to={link.path} className="text-sm text-primary-foreground/70 hover:text-accent transition-colors">
-                    {link.label}
-                  </Link>
+                  <Link to={link.path} className="text-sm text-primary-foreground/70 hover:text-accent transition-colors">{link.label}</Link>
                 </li>
               ))}
             </ul>
@@ -67,20 +63,19 @@ export default function Footer() {
               <p className="font-semibold text-primary-foreground">REJG Legacy Properties</p>
               <p>Austin, Texas</p>
               <a href="mailto:contact@rejglegacyproperties.com" className="block hover:text-accent transition-colors text-xs break-all">contact@rejglegacyproperties.com</a>
-              <Link to="/contact" className="block hover:text-accent transition-colors mt-2">
-                Send us a message →
-              </Link>
+              <Link to="/contact" className="block hover:text-accent transition-colors mt-2">Send us a message →</Link>
             </div>
           </div>
         </div>
 
         <div className="border-t border-primary-foreground/10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-primary-foreground/50">
-            © {new Date().getFullYear()} REJG Legacy Properties | A RE Jones Global LLC Company | All rights reserved.
+            &copy; {new Date().getFullYear()} REJG Legacy Properties | A RE Jones Global LLC Company | All rights reserved.
           </p>
-          <p className="text-xs text-primary-foreground/50">
-            100% Drug &amp; Alcohol Free · Structured Housing · Restored Dignity · Stronger Communities
-          </p>
+          <div className="flex items-center gap-4 text-xs text-primary-foreground/50">
+            <span>100% Drug &amp; Alcohol Free &middot; Structured Housing</span>
+            <Link to="/sms-terms" className="hover:text-primary-foreground/80 transition-colors underline">SMS Terms &amp; Privacy</Link>
+          </div>
         </div>
       </div>
     </footer>
